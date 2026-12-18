@@ -12,9 +12,69 @@ body.bta-placeholder .bta-main{flex:1;display:flex;flex-direction:column;align-i
 body.bta-placeholder .bta-heading{margin:0 0 1.4rem;color:#fff!important;font-size:clamp(1.65rem,4vw,2.55rem);line-height:1.22;letter-spacing:normal;text-transform:none}
 body.bta-placeholder .bta-intro{font-size:clamp(1.08rem,2.2vw,1.25rem);line-height:1.65;color:#fff!important;max-width:34rem;margin:0 0 2rem}
 body.bta-placeholder .bta-launch{font-weight:600;font-size:1.05rem;color:#fff!important;margin:0 0 .8rem}
-body.bta-placeholder .bta-invitation{max-width:34rem;margin:0 0 1.65rem;line-height:1.7;font-size:1rem;color:#fff!important}
+body.bta-placeholder .bta-contact{width:min(100%,34rem);margin:0 auto}
+body.bta-placeholder .bta-contact-secondary{border-top:1px solid rgba(255,255,255,.25);margin:1.75rem auto 0;padding-top:1.6rem}
+body.bta-placeholder .bta-invitation{max-width:34rem;margin:0 0 .8rem;line-height:1.7;font-size:1rem;color:#fff!important}
 body.bta-placeholder .bta-email{display:inline-block;max-width:100%;font-size:1rem;font-weight:500;color:#fff!important;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.25em;padding:.6rem .2rem}
 body.bta-placeholder .bta-email:hover{text-decoration-thickness:2px}
 body.bta-placeholder .bta-email:focus-visible{outline:2px solid #fff;outline-offset:4px}
+body.bta-placeholder .bta-community{display:block;width:min(100%,34rem);padding:0;margin:1.25rem auto 0;background:transparent}
+body.bta-placeholder .bta-community-heading{font-family:inherit;font-size:clamp(1.05rem,2.6vw,1.2rem);font-weight:500;line-height:1.45;letter-spacing:normal;text-transform:none;color:#fff!important;margin:0 0 .85rem}
+body.bta-placeholder .bta-signup{width:100%;margin:0}
+body.bta-placeholder .bta-signup-fields{display:flex;gap:.6rem;align-items:stretch;width:100%}
+body.bta-placeholder .bta-community-input{display:block;flex:1;min-width:0;min-height:44px;max-width:100%;padding:.7rem .9rem;border:1px solid rgba(255,255,255,.85);border-radius:.2rem;background:#fff;color:#18233b!important;font:inherit;line-height:1.35}
+body.bta-placeholder .bta-community-input::placeholder{color:#65708a;opacity:1}
+body.bta-placeholder .bta-community-input:focus-visible{outline:2px solid #fff;outline-offset:3px}
+body.bta-placeholder .bta-consent{font-size:.79rem;line-height:1.55;margin:.8rem auto 0;color:rgba(255,255,255,.88)!important;max-width:33rem}
+body.bta-placeholder .bta-signup-status{font-size:.95rem;line-height:1.5;margin:.85rem 0 0;color:#fff!important}
+body.bta-placeholder .bta-visually-hidden{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+body.bta-placeholder .bta-honeypot{position:absolute;left:-10000px;top:auto;width:1px;height:1px;overflow:hidden}
+body.bta-placeholder [hidden]{display:none!important}
+body.bta-placeholder .bta-community-button{display:inline-flex;flex:0 0 auto;cursor:pointer;align-items:center;justify-content:center;min-height:44px;max-width:100%;padding:.7rem 1.35rem;border:1px solid rgba(255,255,255,.85);border-radius:.2rem;background:transparent;color:#fff!important;font-size:1rem;font-weight:600;line-height:1.35;text-decoration:none;overflow-wrap:anywhere;transition:background .15s,color .15s}
+body.bta-placeholder .bta-community-button:disabled{opacity:.65;cursor:default}
+body.bta-placeholder .bta-community-button:hover:not(:disabled){background:#fff;color:var(--bta-navy)!important}
+body.bta-placeholder .bta-community-button:focus-visible{outline:2px solid #fff;outline-offset:4px}
 body.bta-placeholder .bta-footer{display:block;background:transparent;border-top:1px solid rgba(255,255,255,.25);padding:1.35rem 0;margin:0;font-size:.85rem;color:#fff}
-@media(max-width:480px){body.bta-placeholder .bta-header{padding:2rem 0 1.5rem}body.bta-placeholder .bta-main{padding:3rem 0}}</style></head><body class="bta-placeholder"><div class="bta-shell"><header class="bta-header"><p class="bta-wordmark">British Tarot Archive</p></header><main class="bta-main"><h1 class="bta-heading">Preserving Tarot Heritage</h1><p class="bta-intro">The British Tarot Archive collects, preserves and shares the rich history of tarot in Britain.</p><p class="bta-launch">Our new website launches in 2027</p><p class="bta-invitation">In the meantime, we welcome enquiries from researchers, collectors, artists, publishers, tarot readers and heritage organisations interested in contributing to the Archive.</p><a class="bta-email" href="mailto:mail@britishtarotarchive.org">mail@britishtarotarchive.org</a></main><footer class="bta-footer">Registered with The National Archives · ARCHON 3721</footer></div></body></html>
+@media(max-width:480px){body.bta-placeholder .bta-header{padding:2rem 0 1.5rem}body.bta-placeholder .bta-main{padding:2.6rem 0}body.bta-placeholder .bta-community{margin-top:1.1rem}body.bta-placeholder .bta-contact-secondary{margin-top:1.4rem;padding-top:1.3rem}body.bta-placeholder .bta-signup-fields{flex-direction:column}body.bta-placeholder .bta-community-button,body.bta-placeholder .bta-community-input{width:100%}}</style></head><body class="bta-placeholder"><div class="bta-shell"><header class="bta-header"><p class="bta-wordmark">British Tarot Archive</p></header><main class="bta-main"><h1 class="bta-heading">Preserving Tarot Heritage</h1><p class="bta-intro">The British Tarot Archive collects, preserves and shares the rich history of tarot in Britain.</p><p class="bta-launch">Our new website launches in 2027</p><section class="bta-community" aria-labelledby="bta-community-heading"><h2 id="bta-community-heading" class="bta-community-heading">Interested in becoming part of the BTA community?</h2><form class="bta-signup" id="bta-signup" action="https://script.google.com/macros/s/AKfycbwJ_pPgDwWByZMNUz0hCUkJ8wzf6x6VjgDiZthmZFlePPms4OSdLCJQ8Q7hsa1Ekys-lw/exec" method="post" target="bta-signup-response"><div class="bta-signup-fields"><label class="bta-visually-hidden" for="bta-community-email">Email address</label> <input class="bta-community-input" id="bta-community-email" type="email" name="email" placeholder="Your email address" autocomplete="email" maxlength="254" required aria-describedby="bta-consent"> <button class="bta-community-button" id="bta-signup-button" type="submit">Register your interest</button></div><input type="hidden" name="consent" value="yes"> <input type="hidden" name="token" id="bta-signup-token"><div class="bta-honeypot" aria-hidden="true"><label for="bta-website">Leave this field blank</label><input id="bta-website" name="website" type="text" tabindex="-1" autocomplete="off"></div><p class="bta-consent" id="bta-consent">By registering, you agree to receive occasional email updates from the British Tarot Archive. You can withdraw your consent at any time.</p><p class="bta-signup-status" id="bta-signup-status" aria-live="polite" role="status" hidden></p></form><iframe name="bta-signup-response" title="Registration response" hidden></iframe><noscript><p class="bta-consent">Please enable JavaScript to register, or contact <a href="mailto:mail@britishtarotarchive.org">mail@britishtarotarchive.org</a>.</p></noscript><script>(function(){
+  'use strict';
+  var form = document.getElementById('bta-signup');
+  var button = document.getElementById('bta-signup-button');
+  var tokenField = document.getElementById('bta-signup-token');
+  var status = document.getElementById('bta-signup-status');
+  var active = '';
+  var timeoutId;
+  function display(message) { status.textContent = message; status.hidden = false; }
+  function finish() { clearTimeout(timeoutId); active = ''; button.disabled = false; }
+  form.addEventListener('submit', function(event) {
+    if (active) { event.preventDefault(); return; }
+    if (!window.crypto || !window.crypto.getRandomValues) {
+      event.preventDefault(); display('Registration is unavailable in this browser. Please contact the Archive.'); return;
+    }
+    active = Array.from(window.crypto.getRandomValues(new Uint8Array(16)), function(x) { return x.toString(16).padStart(2, '0'); }).join('');
+    tokenField.value = active;
+    button.disabled = true;
+    display('Registering your interest...');
+    timeoutId = setTimeout(function() {
+      finish();
+      display('We could not confirm your registration. Please try again.');
+    }, 25000);
+  });
+  window.addEventListener('message', function(event) {
+    var originOK = false;
+    try {
+      var origin = new URL(event.origin);
+      originOK = origin.protocol === 'https:' && (origin.hostname === 'script.google.com' || origin.hostname === 'googleusercontent.com' || origin.hostname.endsWith('.googleusercontent.com'));
+    } catch (_) {}
+    var data = event.data;
+    if (!originOK || !active || !data || data.type !== 'bta-community-signup' || data.token !== active || typeof data.ok !== 'boolean') return;
+    finish();
+    if (data.ok) {
+      form.reset();
+      display('Thank you for registering your interest.');
+      document.getElementById('bta-community-email').disabled = true;
+      button.disabled = true;
+    } else {
+      display('We could not save your registration. Please check your email address and try again.');
+    }
+  });
+}());</script></section><div class="bta-contact bta-contact-secondary"><p class="bta-invitation">In the meantime, we welcome enquiries from researchers, collectors, artists, publishers, tarot readers and heritage organisations interested in contributing to the Archive.</p><a class="bta-email" href="mailto:mail@britishtarotarchive.org">mail@britishtarotarchive.org</a></div></main><footer class="bta-footer">Registered with The National Archives · ARCHON 3721</footer></div></body></html>
